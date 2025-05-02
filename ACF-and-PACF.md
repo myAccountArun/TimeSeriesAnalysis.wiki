@@ -1,3 +1,11 @@
+The choice between analyzing the ACF of the complete dataset versus the ACF of residuals after decomposition depends on the nature of your time series:
+- ACF of the Complete Dataset:- If your time series is stationary, you can directly analyze the ACF and PACF of the full dataset.
+- If the series has trend or seasonality, the ACF may show long-term correlations, making it harder to determine the autoregressive order.
+
+- ACF of Residuals After Decomposition:- If your data has trend or seasonality, it's best to decompose the series (e.g., using seasonal decomposition or differencing).
+- After removing trend/seasonality, the residuals should ideally be stationary, making it easier to analyze the ACF and PACF.
+- This approach helps in identifying the true autoregressive structure without interference from non-stationary components.
+
 ## p (autoregressive order)
 
 Identifying the **AR (p)** component:
